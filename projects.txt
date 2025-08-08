@@ -1,0 +1,5 @@
+email:project:details:total_target:start_date:end_date
+bebo@gmail.com:iron:new details:10:2020-05-01:2021-05-01
+happy@gmial.com:happy:make people happy:5000:2020-05-01:2021-05-01
+ahmed@gmial.com:bike:make a bike:2000:2020-05-01:2021-05-01
+bebo@gmail.com:car:5 seats car with 250 top speed:2500:2000-12-21:2025-12-01
